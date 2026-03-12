@@ -1,0 +1,18 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.main-footer {
+  /* Handled in Home.jsx or as a global component if needed */
+}
+
+/* Base transitions */
+* {
+  transition: background-color 0.2s, border-color 0.2s;
+}
